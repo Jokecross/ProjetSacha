@@ -16,7 +16,12 @@ const App: React.FC = () => {
     <BrowserRouter>
       <MockDataProvider>
         <Routes>
-          <Route path="/" element={<Dashboard />} />
+          {/* Landing par défaut */}
+          <Route path="/" element={<Landing />} />
+
+          {/* Application interne */}
+          <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/app" element={<Dashboard />} />
           <Route path="/analyses" element={<Analyses />} />
           <Route path="/analyses/new" element={<NewAnalysis />} />
           <Route path="/analyses/:id" element={<AnalysisDetail />} />
@@ -25,6 +30,7 @@ const App: React.FC = () => {
           <Route path="/landing" element={<Landing />} />
           <Route path="/auth" element={<Auth />} />
           <Route path="/analyze" element={<Analyze />} />
+          {/* Redirection des routes inconnues vers la landing */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </MockDataProvider>
