@@ -1,0 +1,47 @@
+:root {
+  color: #0f172a;
+  background-color: #fdfdfd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.text-gradient-brand {
+  background: linear-gradient(135deg, #ef6741 0%, #f32dbd 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-brand {
+  background: linear-gradient(135deg, #ef6741 0%, #f32dbd 100%);
+}
+
+@keyframes slowslide {
+  0% {
+    transform: translateX(-40%);
+  }
+  50% {
+    transform: translateX(60%);
+  }
+  100% {
+    transform: translateX(-40%);
+  }
+}
+
